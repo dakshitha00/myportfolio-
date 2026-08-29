@@ -1,0 +1,3776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dakshitha Iduranga Gunawardana — Social Media Manager, Digital Growth Strategist, Software Engineer & Web Developer from Pannala, Sri Lanka.">
+<meta name="theme-color" content="#0d1117">
+<title>Dakshitha Iduranga Gunawardana | Digital Growth & Software Engineering</title>
+
+<style>
+:root{
+  --bg:#0d1117;
+  --bg2:#161b22;
+  --panel:rgba(22,27,34,.76);
+  --panel2:rgba(13,17,23,.82);
+  --text:#c9d1d9;
+  --white:#f0f6fc;
+  --muted:#8b949e;
+  --mint:#3fb950;
+  --cyan:#58a6ff;
+  --amber:#d29922;
+  --line:rgba(255,255,255,.08);
+  --line2:rgba(88,166,255,.22);
+  --shadow:0 25px 80px rgba(0,0,0,.38);
+  --radius:24px;
+  --max:1200px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(circle at 10% 10%,rgba(88,166,255,.10),transparent 27%),
+    radial-gradient(circle at 90% 25%,rgba(63,185,80,.08),transparent 28%),
+    radial-gradient(circle at 50% 80%,rgba(210,153,34,.035),transparent 25%),
+    var(--bg);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.015) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.015) 1px,transparent 1px);
+  background-size:50px 50px;
+  mask-image:linear-gradient(to bottom,#000,transparent 95%);
+}
+
+body:after{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  right:-200px;
+  top:20%;
+  border-radius:50%;
+  background:rgba(88,166,255,.035);
+  filter:blur(80px);
+  pointer-events:none;
+  z-index:-1;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+button,
+input,
+textarea{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+.container{
+  width:min(var(--max),calc(100% - 40px));
+  margin:auto;
+}
+
+section{
+  padding:115px 0;
+  position:relative;
+}
+
+.glass{
+  background:var(--panel);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+
+.section-head{
+  max-width:800px;
+  margin-bottom:50px;
+}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 13px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:rgba(255,255,255,.035);
+  color:var(--cyan);
+  font-size:.74rem;
+  font-weight:900;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+
+.section-head h2{
+  color:var(--white);
+  font-size:clamp(2.2rem,5vw,4.3rem);
+  line-height:1.05;
+  letter-spacing:-.06em;
+  margin:18px 0;
+  background:linear-gradient(
+    100deg,
+    var(--white),
+    var(--cyan),
+    var(--mint),
+    var(--white)
+  );
+  background-size:300% auto;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  animation:title-gradient-shift 9s linear infinite;
+}
+
+.section-head p{
+  color:var(--muted);
+  font-size:1rem;
+}
+
+/* TOP PROGRESS */
+#progress{
+  position:fixed;
+  top:0;
+  left:0;
+  width:0;
+  height:3px;
+  z-index:9999;
+  background:linear-gradient(90deg,var(--mint),var(--cyan),var(--amber));
+  box-shadow:0 0 15px rgba(88,166,255,.8);
+}
+
+/* NAV */
+header{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:1000;
+  background:rgba(13,17,23,.70);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.nav{
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo{
+  font-size:1.08rem;
+  font-weight:950;
+  letter-spacing:-.06em;
+  color:var(--white);
+}
+
+.logo span{
+  color:var(--mint);
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+.nav-links a{
+  position:relative;
+  color:var(--muted);
+  font-size:.85rem;
+  font-weight:700;
+  transition:.3s;
+}
+
+.nav-links a:after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-8px;
+  width:0;
+  height:2px;
+  border-radius:10px;
+  background:linear-gradient(90deg,var(--mint),var(--cyan));
+  transition:.35s var(--ease);
+}
+
+.nav-links a:hover{
+  color:var(--white);
+}
+
+.nav-links a:hover:after{
+  width:100%;
+  animation:nav-link-underline .5s;
+}
+
+.menu{
+  display:none;
+  border:0;
+  background:none;
+  color:var(--white);
+  font-size:1.5rem;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  padding-top:145px;
+  overflow:hidden;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.12fr .88fr;
+  gap:70px;
+  align-items:center;
+}
+
+.hero-copy{
+  animation:hero-fade-in 1s var(--ease) both;
+}
+
+.status{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:9px 14px;
+  border:1px solid rgba(63,185,80,.25);
+  background:rgba(63,185,80,.07);
+  border-radius:999px;
+  color:#8ee59a;
+  font-size:.76rem;
+  font-weight:850;
+  animation:subtle-pulse 3s infinite;
+}
+
+.dot{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--mint);
+  box-shadow:0 0 15px var(--mint);
+  animation:status-indicator-blink 1.5s infinite;
+}
+
+.location{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin:21px 0 15px;
+  color:var(--mint);
+  font-weight:850;
+  font-size:.9rem;
+}
+
+.location svg{
+  width:18px;
+  height:18px;
+}
+
+.hero h1{
+  color:var(--white);
+  font-size:clamp(3.2rem,7vw,6.8rem);
+  line-height:.91;
+  letter-spacing:-.075em;
+}
+
+.gradient-title{
+  background:linear-gradient(
+    100deg,
+    var(--white),
+    var(--cyan),
+    var(--mint),
+    var(--white)
+  );
+  background-size:300% auto;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  animation:title-gradient-shift 7s linear infinite;
+}
+
+.hero-role{
+  min-height:44px;
+  margin:26px 0 14px;
+  font-size:clamp(1.05rem,2vw,1.4rem);
+  font-weight:750;
+  color:#dbe5ed;
+}
+
+.cursor{
+  display:inline-block;
+  width:2px;
+  height:1.15em;
+  margin-left:4px;
+  background:var(--mint);
+  vertical-align:middle;
+  animation:typing-text-cursor .8s infinite;
+}
+
+.hero-description{
+  max-width:760px;
+  color:var(--muted);
+  font-size:1.03rem;
+}
+
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:30px;
+}
+
+.btn{
+  position:relative;
+  overflow:hidden;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:48px;
+  padding:12px 19px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.04);
+  color:var(--white);
+  font-size:.86rem;
+  font-weight:850;
+  transition:
+    transform .3s var(--ease),
+    border-color .3s,
+    box-shadow .3s,
+    background .3s;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+  border-color:rgba(88,166,255,.45);
+  box-shadow:0 15px 35px rgba(0,0,0,.32);
+}
+
+.btn.primary{
+  background:linear-gradient(
+    135deg,
+    rgba(63,185,80,.16),
+    rgba(88,166,255,.16)
+  );
+  border-color:rgba(63,185,80,.40);
+}
+
+.btn.primary:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    100deg,
+    transparent,
+    rgba(255,255,255,.12),
+    transparent
+  );
+  transform:translateX(-120%);
+  transition:.8s;
+}
+
+.btn.primary:hover:before{
+  transform:translateX(120%);
+}
+
+/* HERO VISUAL */
+.hero-visual{
+  min-height:500px;
+  display:grid;
+  place-items:center;
+  position:relative;
+}
+
+.avatar-orbit{
+  position:relative;
+  width:min(390px,78vw);
+  aspect-ratio:1;
+  display:grid;
+  place-items:center;
+}
+
+.avatar-orbit:before,
+.avatar-orbit:after{
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  border:1px solid rgba(88,166,255,.22);
+}
+
+.avatar-orbit:before{
+  inset:-18px;
+  border-top-color:var(--cyan);
+  animation:avatar-ring-spin 8s linear infinite;
+}
+
+.avatar-orbit:after{
+  inset:-36px;
+  border-color:rgba(63,185,80,.13);
+  border-right-color:var(--mint);
+  animation:avatar-ring-spin 14s linear infinite reverse;
+}
+
+.avatar{
+  width:72%;
+  height:72%;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at 35% 25%,rgba(88,166,255,.35),transparent 28%),
+    radial-gradient(circle at 70% 75%,rgba(63,185,80,.15),transparent 30%),
+    linear-gradient(145deg,#202b36,#0d1218);
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:
+    0 0 100px rgba(88,166,255,.13),
+    inset 0 0 60px rgba(63,185,80,.05);
+  animation:avatar-float 5s ease-in-out infinite;
+}
+
+.avatar strong{
+  color:var(--white);
+  font-size:clamp(3.2rem,8vw,6rem);
+  letter-spacing:-.12em;
+}
+
+.orbit-tag{
+  position:absolute;
+  z-index:2;
+  padding:9px 13px;
+  border-radius:999px;
+  background:rgba(22,27,34,.88);
+  border:1px solid var(--line);
+  backdrop-filter:blur(10px);
+  color:#d7e0e8;
+  font-size:.72rem;
+  font-weight:850;
+  animation:badge-bounce 4s ease-in-out infinite;
+}
+
+.tag1{
+  top:8%;
+  right:0;
+}
+
+.tag2{
+  left:-2%;
+  bottom:13%;
+  animation-delay:.7s;
+}
+
+.tag3{
+  right:-4%;
+  top:50%;
+  animation-delay:1.3s;
+}
+
+/* STATS */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:58px;
+}
+
+.stat{
+  padding:24px;
+  border-radius:20px;
+  transition:.35s var(--ease);
+}
+
+.stat:hover{
+  transform:translateY(-7px) scale(1.02);
+  box-shadow:0 25px 55px rgba(0,0,0,.32);
+  animation:card-glow-border .8s;
+}
+
+.stat strong{
+  display:block;
+  color:var(--white);
+  font-size:2rem;
+  letter-spacing:-.06em;
+}
+
+.stat span{
+  color:var(--muted);
+  font-size:.8rem;
+}
+
+/* MARQUEE */
+.marquee{
+  overflow:hidden;
+  border-block:1px solid var(--line);
+  background:rgba(255,255,255,.015);
+}
+
+.marquee-track{
+  width:max-content;
+  display:flex;
+  animation:scrolling-marquee 30s linear infinite;
+}
+
+.marquee-item{
+  padding:18px 34px;
+  white-space:nowrap;
+  color:#7d8995;
+  font-size:.75rem;
+  font-weight:900;
+  letter-spacing:.13em;
+}
+
+/* ABOUT */
+.about-box{
+  padding:34px;
+  border-radius:var(--radius);
+}
+
+.about-box p{
+  color:var(--muted);
+  font-size:.96rem;
+}
+
+.about-box strong{
+  color:var(--white);
+}
+
+/* SKILLS */
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+
+.skill-card{
+  position:relative;
+  overflow:hidden;
+  padding:29px;
+  border-radius:var(--radius);
+  transition:.4s var(--ease);
+}
+
+.skill-card:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    110deg,
+    transparent,
+    rgba(88,166,255,.08),
+    transparent
+  );
+  transform:translateX(-110%);
+  transition:.8s;
+}
+
+.skill-card:hover{
+  transform:translateY(-9px);
+  border-color:rgba(88,166,255,.28);
+  box-shadow:0 30px 70px rgba(0,0,0,.35);
+}
+
+.skill-card:hover:before{
+  transform:translateX(110%);
+}
+
+.skill-icon{
+  width:45px;
+  height:45px;
+  display:grid;
+  place-items:center;
+  border-radius:14px;
+  margin-bottom:20px;
+  background:rgba(88,166,255,.08);
+  color:var(--cyan);
+  font-weight:950;
+}
+
+.skill-card h3{
+  margin-bottom:12px;
+  color:var(--white);
+  font-size:1.25rem;
+}
+
+.skill-card p{
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.skills-list{
+  list-style:none;
+  display:grid;
+  gap:9px;
+  margin-top:20px;
+}
+
+.skills-list li{
+  position:relative;
+  padding-left:18px;
+  color:#abb7c1;
+  font-size:.82rem;
+  animation:staggered-list-appear .6s both;
+}
+
+.skills-list li:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.7em;
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--mint);
+  box-shadow:0 0 8px rgba(63,185,80,.4);
+}
+
+.skills-list li:nth-child(2){animation-delay:.08s}
+.skills-list li:nth-child(3){animation-delay:.16s}
+.skills-list li:nth-child(4){animation-delay:.24s}
+.skills-list li:nth-child(5){animation-delay:.32s}
+
+.progress-wrap{
+  margin-top:22px;
+}
+
+.progress-label{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:7px;
+  color:var(--muted);
+  font-size:.74rem;
+}
+
+.progress-label b{
+  color:var(--cyan);
+}
+
+.progress{
+  height:5px;
+  overflow:hidden;
+  border-radius:10px;
+  background:#20262d;
+}
+
+.progress i{
+  display:block;
+  width:0;
+  height:100%;
+  border-radius:10px;
+  background:linear-gradient(90deg,var(--mint),var(--cyan));
+  transition:width 1.6s var(--ease);
+}
+
+/* SERVICES */
+.services{
+  max-width:900px;
+  display:grid;
+  gap:12px;
+}
+
+.service{
+  overflow:hidden;
+  border-radius:20px;
+}
+
+.service button{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px;
+  border:0;
+  background:none;
+  color:var(--white);
+  text-align:left;
+  font-weight:900;
+}
+
+.service button span:last-child{
+  color:var(--cyan);
+  font-size:1.3rem;
+  transition:.3s;
+}
+
+.service.open button span:last-child{
+  transform:rotate(45deg);
+}
+
+.service-content{
+  display:grid;
+  grid-template-rows:0fr;
+  transition:grid-template-rows .5s var(--ease);
+}
+
+.service-content>div{
+  overflow:hidden;
+}
+
+.service.open .service-content{
+  grid-template-rows:1fr;
+}
+
+.service-content p{
+  padding:0 22px 22px;
+  color:var(--muted);
+  font-size:.89rem;
+}
+
+/* TIMELINE */
+.timeline{
+  position:relative;
+  max-width:930px;
+  margin:auto;
+}
+
+.timeline:before{
+  content:"";
+  position:absolute;
+  left:18px;
+  top:0;
+  bottom:0;
+  width:1px;
+  background:linear-gradient(
+    var(--cyan),
+    rgba(88,166,255,.03)
+  );
+}
+
+.timeline-item{
+  position:relative;
+  padding-left:60px;
+  margin-bottom:34px;
+}
+
+.timeline-dot{
+  position:absolute;
+  left:10px;
+  top:5px;
+  width:17px;
+  height:17px;
+  border-radius:50%;
+  background:var(--bg);
+  border:2px solid var(--cyan);
+  box-shadow:0 0 18px rgba(88,166,255,.35);
+  animation:timeline-dot-pulse 2s infinite;
+}
+
+.timeline-card{
+  padding:25px;
+  border-radius:20px;
+  transition:.35s var(--ease);
+}
+
+.timeline-card:hover{
+  transform:translateX(6px);
+  border-color:rgba(88,166,255,.25);
+}
+
+.timeline-card small{
+  color:var(--mint);
+  font-weight:900;
+  font-size:.72rem;
+  letter-spacing:.08em;
+}
+
+.timeline-card h3{
+  color:var(--white);
+  margin:5px 0 8px;
+  font-size:1.18rem;
+}
+
+.timeline-card p{
+  color:var(--muted);
+  font-size:.88rem;
+}
+
+.chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:15px;
+}
+
+.chip{
+  padding:5px 9px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:rgba(255,255,255,.035);
+  color:#aeb9c4;
+  font-size:.69rem;
+  transition:.25s;
+}
+
+.chip:hover{
+  color:var(--cyan);
+  border-color:rgba(88,166,255,.3);
+  box-shadow:0 0 18px rgba(88,166,255,.12);
+  transform:translateY(-2px);
+}
+
+/* CALCULATOR */
+.calc-grid{
+  display:grid;
+  grid-template-columns:1fr .78fr;
+  gap:20px;
+}
+
+.calc-panel,
+.quote-panel{
+  padding:30px;
+  border-radius:var(--radius);
+}
+
+.calc-panel h3{
+  color:var(--white);
+}
+
+.checks{
+  display:grid;
+  gap:10px;
+  margin-top:21px;
+}
+
+.check{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:14px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:rgba(255,255,255,.025);
+  transition:.25s;
+}
+
+.check:hover{
+  border-color:rgba(63,185,80,.3);
+  transform:translateX(4px);
+}
+
+.check input{
+  width:17px;
+  height:17px;
+  accent-color:var(--mint);
+}
+
+.check span{
+  color:#c7d1da;
+  font-size:.85rem;
+}
+
+.check small{
+  color:var(--muted);
+}
+
+.quote-panel{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.quote-label{
+  color:var(--muted);
+  font-size:.72rem;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+
+.quote{
+  margin:12px 0;
+  color:var(--white);
+  font-size:4.2rem;
+  font-weight:950;
+  line-height:1;
+  letter-spacing:-.08em;
+}
+
+.quote-details{
+  min-height:48px;
+  margin-bottom:20px;
+  color:var(--muted);
+  font-size:.82rem;
+}
+
+/* PORTFOLIO */
+.filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+  margin-bottom:25px;
+}
+
+.filter{
+  padding:9px 14px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:rgba(255,255,255,.03);
+  color:var(--muted);
+  transition:.25s;
+}
+
+.filter:hover,
+.filter.active{
+  color:var(--white);
+  border-color:rgba(88,166,255,.35);
+  background:rgba(88,166,255,.1);
+}
+
+.projects{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+
+.project{
+  position:relative;
+  overflow:hidden;
+  border-radius:22px;
+  cursor:pointer;
+  transition:.4s var(--ease);
+}
+
+.project:hover{
+  transform:translateY(-8px);
+  border-color:rgba(88,166,255,.35);
+  box-shadow:0 28px 65px rgba(0,0,0,.4);
+}
+
+.project.hidden{
+  display:none;
+}
+
+.project.highlight{
+  border-color:rgba(63,185,80,.3);
+}
+
+.project.visual{
+  position:relative;
+  height:205px;
+  overflow:hidden;
+}
+
+.project.visual:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at 25% 30%,rgba(88,166,255,.48),transparent 23%),
+    radial-gradient(circle at 75% 70%,rgba(63,185,80,.35),transparent 25%),
+    radial-gradient(circle at 50% 50%,rgba(210,153,34,.10),transparent 32%),
+    linear-gradient(135deg,#151d26,#090c10);
+  transition:.7s var(--ease);
+}
+
+.project.visual:after{
+  content:"";
+  position:absolute;
+  inset:15px;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:15px;
+}
+
+.project:hover .visual:before{
+  transform:scale(1.08);
+  animation:image-zoom-in .8s var(--ease);
+}
+
+.project-body{
+  padding:20px;
+}
+
+.project-body small{
+  color:var(--cyan);
+  font-size:.68rem;
+  font-weight:900;
+  letter-spacing:.1em;
+}
+
+.project-body h3{
+  color:var(--white);
+  margin:5px 0 7px;
+  font-size:1.05rem;
+}
+
+.project-body p{
+  color:var(--muted);
+  font-size:.79rem;
+}
+
+.project.highlight:after{
+  content:"";
+  position:absolute;
+  inset:-1px;
+  border-radius:22px;
+  border:1px solid transparent;
+  border-top-color:var(--mint);
+  pointer-events:none;
+  animation:border-beam-trace 3s linear infinite;
+}
+
+/* PHILOSOPHY */
+.philosophy{
+  padding:34px;
+  border-radius:var(--radius);
+}
+
+.philosophy p{
+  color:var(--muted);
+  font-size:.95rem;
+}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;
+  grid-template-columns:.78fr 1.22fr;
+  gap:20px;
+}
+
+.contact-card{
+  padding:30px;
+  border-radius:var(--radius);
+}
+
+.contact-card h3{
+  color:var(--white);
+  font-size:1.45rem;
+}
+
+.contact-links{
+  display:grid;
+  gap:12px;
+  margin-top:25px;
+}
+
+.contact-link{
+  width:100%;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  text-align:left;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:rgba(255,255,255,.025);
+  color:var(--white);
+  transition:.25s;
+}
+
+.contact-link:hover{
+  transform:translateX(5px);
+  border-color:rgba(88,166,255,.32);
+}
+
+.contact-link b{
+  color:var(--white);
+  font-size:.82rem;
+}
+
+.contact-link span{
+  color:var(--muted);
+  font-size:.78rem;
+}
+
+.map-badge{
+  margin-top:20px;
+  padding:16px;
+  border:1px solid rgba(63,185,80,.14);
+  border-radius:16px;
+  background:rgba(63,185,80,.045);
+  color:#b2c0ca;
+  font-size:.83rem;
+}
+
+.map-badge span{
+  color:var(--muted);
+}
+
+.socials{
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+
+.social{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--line);
+  border-radius:13px;
+  color:var(--muted);
+  font-weight:900;
+  transition:.3s;
+}
+
+.social:hover{
+  color:var(--cyan);
+  border-color:rgba(88,166,255,.35);
+  transform:rotateY(180deg);
+}
+
+.form{
+  display:grid;
+  gap:14px;
+}
+
+.field{
+  display:grid;
+  gap:7px;
+}
+
+.field label{
+  color:var(--muted);
+  font-size:.7rem;
+  font-weight:900;
+  letter-spacing:.08em;
+}
+
+.field input,
+.field textarea{
+  width:100%;
+  outline:none;
+  padding:14px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:rgba(255,255,255,.035);
+  color:var(--white);
+  resize:vertical;
+  transition:.25s;
+}
+
+.field input:focus,
+.field textarea:focus{
+  border-color:rgba(88,166,255,.55);
+  box-shadow:0 0 0 4px rgba(88,166,255,.07);
+  transform:translateY(-1px);
+}
+
+/* ROAD VEHICLE */
+.road{
+  position:fixed;
+  z-index:90;
+  top:100px;
+  right:16px;
+  bottom:100px;
+  width:4px;
+  border-radius:10px;
+  background:rgba(255,255,255,.07);
+}
+
+.road-fill{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:0;
+  border-radius:10px;
+  background:linear-gradient(var(--mint),var(--cyan));
+  box-shadow:0 0 13px rgba(88,166,255,.5);
+}
+
+.vehicle{
+  position:absolute;
+  top:0;
+  left:50%;
+  width:30px;
+  height:30px;
+  display:grid;
+  place-items:center;
+  transform:translate(-50%,-50%);
+  border:2px solid var(--mint);
+  border-radius:50%;
+  background:var(--bg2);
+  box-shadow:0 0 20px rgba(63,185,80,.45);
+  transition:top .08s linear;
+}
+
+.vehicle:before{
+  content:"";
+  width:8px;
+  height:13px;
+  border-radius:5px;
+  background:linear-gradient(var(--cyan),var(--mint));
+  box-shadow:0 0 10px var(--cyan);
+}
+
+/* BACK TOP */
+.top-btn{
+  position:fixed;
+  right:29px;
+  bottom:25px;
+  z-index:95;
+  width:45px;
+  height:45px;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:rgba(22,27,34,.9);
+  color:var(--white);
+  opacity:0;
+  pointer-events:none;
+  transition:.3s;
+}
+
+.top-btn.show{
+  opacity:1;
+  pointer-events:auto;
+  animation:scroll-to-top-bounce 1.5s infinite;
+}
+
+/* MODAL */
+.modal{
+  position:fixed;
+  inset:0;
+  z-index:3000;
+  display:none;
+  place-items:center;
+  padding:20px;
+  background:rgba(0,0,0,.72);
+  backdrop-filter:blur(10px);
+}
+
+.modal.open{
+  display:grid;
+}
+
+.modal-box{
+  position:relative;
+  width:min(700px,100%);
+  padding:31px;
+  border-radius:25px;
+  animation:modal-fade-scale .4s var(--ease);
+}
+
+.close{
+  position:absolute;
+  right:17px;
+  top:12px;
+  border:0;
+  background:none;
+  color:var(--muted);
+  font-size:1.7rem;
+}
+
+.modal-box h3{
+  margin:16px 0 12px;
+  color:var(--white);
+  font-size:2rem;
+  letter-spacing:-.04em;
+}
+
+.modal-box p{
+  color:var(--muted);
+  font-size:.93rem;
+}
+
+.modal-meta{
+  margin-top:20px;
+  padding:16px;
+  border-radius:14px;
+  background:rgba(255,255,255,.035);
+  color:#aeb9c4;
+  font-size:.82rem;
+}
+
+/* FOOTER */
+footer{
+  padding:35px 0;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:.75rem;
+}
+
+footer .container{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+}
+
+/* PARTICLES */
+.particle{
+  position:fixed;
+  width:3px;
+  height:3px;
+  border-radius:50%;
+  background:var(--cyan);
+  opacity:.3;
+  pointer-events:none;
+  z-index:-1;
+  animation:float-particles linear infinite;
+}
+
+/* KEYFRAMES */
+@keyframes hero-fade-in{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes title-gradient-shift{
+  to{background-position:300% center}
+}
+
+@keyframes car-road-scroll{
+  from{transform:translate(-50%,-50%) rotate(0)}
+  to{transform:translate(-50%,-50%) rotate(360deg)}
+}
+
+@keyframes subtle-pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(63,185,80,0)}
+  50%{box-shadow:0 0 0 8px rgba(63,185,80,.055)}
+}
+
+@keyframes card-hover-lift{
+  to{transform:translateY(-9px)}
+}
+
+@keyframes card-glow-border{
+  50%{box-shadow:0 0 35px rgba(88,166,255,.13)}
+}
+
+@keyframes glass-shimmer{
+  to{transform:translateX(110%)}
+}
+
+@keyframes staggered-list-appear{
+  from{opacity:0;transform:translateX(-13px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes counter-number-tick{
+  from{opacity:.2;transform:translateY(9px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes badge-bounce{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+}
+
+@keyframes avatar-ring-spin{
+  to{transform:rotate(360deg)}
+}
+
+@keyframes avatar-float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-12px)}
+}
+
+@keyframes float-particles{
+  0%{transform:translateY(20px);opacity:0}
+  25%,75%{opacity:.7}
+  100%{transform:translateY(-100px);opacity:0}
+}
+
+@keyframes typing-text-cursor{
+  50%{opacity:0}
+}
+
+@keyframes progress-bar-fill{
+  from{width:0}
+}
+
+@keyframes accordion-expand{
+  from{grid-template-rows:0fr}
+  to{grid-template-rows:1fr}
+}
+
+@keyframes modal-fade-scale{
+  from{opacity:0;transform:scale(.92) translateY(20px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes timeline-dot-pulse{
+  50%{
+    box-shadow:
+      0 0 0 8px rgba(88,166,255,.05),
+      0 0 23px rgba(88,166,255,.55);
+  }
+}
+
+@keyframes social-icon-rotate{
+  to{transform:rotateY(360deg)}
+}
+
+@keyframes button-ripple{
+  to{transform:scale(5);opacity:0}
+}
+
+@keyframes nav-link-underline{
+  50%{box-shadow:0 0 10px var(--cyan)}
+}
+
+@keyframes tab-slide-switch{
+  from{opacity:0;transform:translateX(15px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes image-zoom-in{
+  to{transform:scale(1.06)}
+}
+
+@keyframes magnetic-button{
+  50%{transform:translate(2px,-2px)}
+}
+
+@keyframes tag-hover-glow{
+  50%{box-shadow:0 0 20px rgba(88,166,255,.16)}
+}
+
+@keyframes scrolling-marquee{
+  to{transform:translateX(-50%)}
+}
+
+@keyframes stats-card-scale{
+  50%{transform:scale(1.05)}
+}
+
+@keyframes scroll-to-top-bounce{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+
+@keyframes testimonial-fade-slide{
+  from{opacity:0;transform:translateX(25px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes status-indicator-blink{
+  50%{opacity:.35;transform:scale(.75)}
+}
+
+@keyframes border-beam-trace{
+  0%{clip-path:inset(0 100% 98% 0)}
+  25%{clip-path:inset(0 0 98% 0)}
+  50%{clip-path:inset(0 0 0 98%)}
+  75%{clip-path:inset(98% 0 0 0)}
+  100%{clip-path:inset(0 100% 98% 0)}
+}
+
+@keyframes tooltip-pop-up{
+  from{opacity:0;transform:translateY(5px)}
+  to{opacity:1;transform:none}
+}
+
+@keyframes ripple{
+  to{transform:scale(4);opacity:0}
+}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+
+  .hero-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero-visual{
+    min-height:430px;
+  }
+
+  .calc-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .stats{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .projects{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:720px){
+
+  section{
+    padding:78px 0;
+  }
+
+  .container{
+    width:min(100% - 26px,var(--max));
+  }
+
+  .nav{
+    height:70px;
+  }
+
+  .menu{
+    display:block;
+  }
+
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:70px;
+    left:13px;
+    right:13px;
+    padding:20px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:18px;
+    background:rgba(13,17,23,.97);
+    border:1px solid var(--line);
+    border-radius:18px;
+  }
+
+  .nav-links.open{
+    display:flex;
+    animation:modal-fade-scale .3s var(--ease);
+  }
+
+  .hero{
+    padding-top:115px;
+  }
+
+  .hero h1{
+    font-size:clamp(3rem,15vw,5rem);
+  }
+
+  .hero-visual{
+    min-height:360px;
+  }
+
+  .skill-grid,
+  .projects{
+    grid-template-columns:1fr;
+  }
+
+  .stats{
+    gap:9px;
+  }
+
+  .stat{
+    padding:17px;
+  }
+
+  .stat strong{
+    font-size:1.5rem;
+  }
+
+  .road{
+    display:none;
+  }
+
+  footer .container{
+    flex-direction:column;
+  }
+
+  .about-box,
+  .philosophy,
+  .calc-panel,
+  .quote-panel,
+  .contact-card{
+    padding:23px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  *,
+  *:before,
+  *:after{
+    animation-duration:.001ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+    transition-duration:.001ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="progress"></div>
+
+<header>
+<nav class="nav container" aria-label="Primary Navigation">
+
+<a href="#home" class="logo">
+DAKSHITHA<span>.</span>
+</a>
+
+<button class="menu" id="menu" aria-label="Open navigation">
+☰
+</button>
+
+<div class="nav-links" id="navLinks">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#services">Services</a>
+<a href="#experience">Journey</a>
+<a href="#calculator">Calculator</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+</header>
+
+
+<div class="road" aria-hidden="true">
+<div class="road-fill" id="roadFill"></div>
+<div class="vehicle" id="vehicle"></div>
+</div>
+
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-grid">
+
+<div class="hero-copy">
+
+<div class="status">
+<span class="dot"></span>
+Available for SMM, Dev &amp; Business Growth Projects
+</div>
+
+<div class="location">
+
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+<circle cx="12" cy="10" r="2.5"/>
+</svg>
+
+Pannala, Sri Lanka
+
+</div>
+
+<h1>
+<span class="gradient-title">Dakshitha</span>
+<br>
+Iduranga.
+</h1>
+
+<div class="hero-role">
+<span id="typing"></span>
+<span class="cursor"></span>
+</div>
+
+<p class="hero-description">
+I build digital growth systems where creative storytelling meets engineering discipline. My work combines social media strategy, visual design, AI-assisted creative workflows, web development, software engineering, analytics, and ongoing technical management to help businesses turn attention into measurable opportunity. Instead of treating marketing and technology as separate departments, I connect them into one practical digital ecosystem designed around the customer journey.
+</p>
+
+<div class="actions">
+
+<a href="#contact" class="btn primary pulse magnetic">
+Start a Project →
+</a>
+
+<a href="#portfolio" class="btn">
+Explore My Work
+</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-visual">
+
+<div class="avatar-orbit">
+
+<div class="avatar">
+<strong>DIG</strong>
+</div>
+
+<span class="orbit-tag tag1">Creative × Code</span>
+<span class="orbit-tag tag2">AI Workflows</span>
+<span class="orbit-tag tag3">Growth Strategy</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="stats">
+
+<div class="stat glass">
+<strong class="counter" data-target="100">+0K</strong>
+<span>Audience Reached</span>
+</div>
+
+<div class="stat glass">
+<strong class="counter" data-target="99.8">0%</strong>
+<span>System Uptime</span>
+</div>
+
+<div class="stat glass">
+<strong class="counter" data-target="10">0+</strong>
+<span>Integrated Campaigns</span>
+</div>
+
+<div class="stat glass">
+<strong class="counter" data-target="100">0%</strong>
+<span>Client Satisfaction</span>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- MARQUEE -->
+<div class="marquee">
+
+<div class="marquee-track">
+
+<span class="marquee-item">SOCIAL MEDIA STRATEGY</span>
+<span class="marquee-item">DIGITAL GROWTH</span>
+<span class="marquee-item">CREATIVE AI</span>
+<span class="marquee-item">WEB ENGINEERING</span>
+<span class="marquee-item">SOFTWARE DEVELOPMENT</span>
+<span class="marquee-item">ANALYTICS</span>
+<span class="marquee-item">DEVSECOPS</span>
+
+<span class="marquee-item">SOCIAL MEDIA STRATEGY</span>
+<span class="marquee-item">DIGITAL GROWTH</span>
+<span class="marquee-item">CREATIVE AI</span>
+<span class="marquee-item">WEB ENGINEERING</span>
+<span class="marquee-item">SOFTWARE DEVELOPMENT</span>
+<span class="marquee-item">ANALYTICS</span>
+<span class="marquee-item">DEVSECOPS</span>
+
+</div>
+
+</div>
+
+
+<!-- ABOUT -->
+<section id="about">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">01 / Profile</span>
+
+<h2>
+A creative strategist with an engineer's mindset.
+</h2>
+
+<p>
+Modern businesses compete in two worlds simultaneously: the world of attention and the world of infrastructure. I work at the intersection of both.
+</p>
+
+</div>
+
+
+<div class="about-box glass">
+
+<p>
+My approach begins with understanding what a business needs to communicate, who it needs to reach, and what action the audience should take. From there, I translate that strategy into content systems, visual assets, campaigns, landing pages, websites, dashboards, automations, and maintainable technical foundations.
+</p>
+
+<br>
+
+<p>
+My strongest differentiator is the ability to move between creative and technical thinking without losing sight of business objectives. A social campaign should not exist simply to collect likes; it should strengthen positioning, build trust, generate qualified attention, or move prospects toward an appropriate conversion path.
+</p>
+
+<br>
+
+<p>
+Likewise, a website should not only look impressive. It should load quickly, communicate value clearly, support search visibility, remain secure, and give the owner a practical platform for growth. I bring these perspectives together so every digital touchpoint can contribute to the same larger objective.
+</p>
+
+<br>
+
+<p>
+Based in <strong>Pannala, Sri Lanka</strong>, I am building a multidisciplinary career around Social Media Management, Digital Growth Strategy, Software Engineering, Web Development, creative production, and emerging AI technologies.
+</p>
+
+<br>
+
+<p>
+I enjoy solving problems where creativity alone is not enough and engineering alone is not enough. The best solution is often a combination: compelling content supported by intelligent targeting, beautiful interfaces backed by clean code, or an AI workflow that saves a team hours while preserving a human creative direction.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">02 / Capability Matrix</span>
+
+<h2>
+From content ideas to complete digital systems.
+</h2>
+
+<p>
+My skill set is intentionally broad, but every capability is connected to a practical business outcome: stronger visibility, better communication, higher-quality customer journeys, improved operational efficiency, or a more reliable technical platform.
+</p>
+
+</div>
+
+
+<div class="skill-grid">
+
+
+<article class="skill-card glass">
+
+<div class="skill-icon">01</div>
+
+<h3>
+Social Media Management &amp; Business Marketing
+</h3>
+
+<p>
+I develop social media systems around brand positioning, audience behavior, consistency, and measurable growth rather than random posting.
+</p>
+
+<ul class="skills-list">
+
+<li>Strategic content planning and viral-content calendars</li>
+
+<li>Facebook, Instagram, TikTok, LinkedIn, YouTube and X strategy</li>
+
+<li>Targeted advertising, audience segmentation and funnel optimization</li>
+
+<li>Trend research, profile revamps, lead generation and analytics audits</li>
+
+<li>Content pillars, campaign concepts, captions, creative direction and reporting</li>
+
+</ul>
+
+<div class="progress-wrap">
+
+<div class="progress-label">
+<span>Strategic Capability</span>
+<b>95%</b>
+</div>
+
+<div class="progress">
+<i data-width="95%"></i>
+</div>
+
+</div>
+
+</article>
+
+
+<article class="skill-card glass">
+
+<div class="skill-icon">02</div>
+
+<h3>
+Creative Media, Photo Editing &amp; AI Workflows
+</h3>
+
+<p>
+I turn ideas into polished visual communication using editing tools, design systems, video workflows, and modern generative-AI techniques.
+</p>
+
+<ul class="skills-list">
+
+<li>Advanced photo editing, retouching and promotional banner design</li>
+
+<li>Canva and Adobe-oriented creative production workflows</li>
+
+<li>Short-form Reels, TikToks, Shorts and promotional video editing</li>
+
+<li>Cinematic AI image prompting and creative prompt engineering</li>
+
+<li>Gemini API concepts and AI-assisted content automation workflows</li>
+
+</ul>
+
+<div class="progress-wrap">
+
+<div class="progress-label">
+<span>Creative Production</span>
+<b>92%</b>
+</div>
+
+<div class="progress">
+<i data-width="92%"></i>
+</div>
+
+</div>
+
+</article>
+
+
+<article class="skill-card glass">
+
+<div class="skill-icon">03</div>
+
+<h3>
+Software Engineering &amp; Business Web Development
+</h3>
+
+<p>
+I design digital products with maintainability, scalability, security, performance, and usability in mind.
+</p>
+
+<ul class="skills-list">
+
+<li>Custom web applications using clean, structured development practices</li>
+
+<li>Responsive business websites, landing pages and conversion experiences</li>
+
+<li>Backend architecture, database integration and REST API development</li>
+
+<li>E-commerce platforms, dashboards and business-management interfaces</li>
+
+<li>OWASP-aware security thinking and DevSecOps-oriented workflows</li>
+
+</ul>
+
+<div class="progress-wrap">
+
+<div class="progress-label">
+<span>Engineering Capability</span>
+<b>90%</b>
+</div>
+
+<div class="progress">
+<i data-width="90%"></i>
+</div>
+
+</div>
+
+</article>
+
+
+<article class="skill-card glass">
+
+<div class="skill-icon">04</div>
+
+<h3>
+Website Maintenance, Hosting &amp; System Management
+</h3>
+
+<p>
+A website needs attention after launch. I focus on keeping digital properties stable, fast, secure, current, and useful to the business.
+</p>
+
+<ul class="skills-list">
+
+<li>Continuous maintenance, performance and speed optimization</li>
+
+<li>Bug diagnosis, security updates and SSL management</li>
+
+<li>Domain, hosting and availability monitoring</li>
+
+<li>Content, product and inventory updates for business websites</li>
+
+<li>Technical troubleshooting and operational improvement</li>
+
+</ul>
+
+<div class="progress-wrap">
+
+<div class="progress-label">
+<span>Technical Operations</span>
+<b>88%</b>
+</div>
+
+<div class="progress">
+<i data-width="88%"></i>
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section id="services">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">03 / Services</span>
+
+<h2>
+Flexible services built around real business problems.
+</h2>
+
+<p>
+Whether a business needs better visibility, a stronger digital identity, a new website, or reliable technical support, services can be combined into a practical growth package rather than forcing every client into the same model.
+</p>
+
+</div>
+
+
+<div class="services">
+
+
+<article class="service glass open">
+
+<button type="button">
+<span>Social Media Growth System</span>
+<span>＋</span>
+</button>
+
+<div class="service-content">
+
+<div>
+
+<p>
+Includes content strategy, platform planning, campaign concepts, profile optimization, creative direction, audience research, analytics review, and a repeatable publishing system designed around business goals. The focus is not merely on volume. It is on building recognizable communication that can attract the right audience and support a measurable customer journey.
+</p>
+
+</div>
+
+</div>
+
+</article>
+
+
+<article class="service glass">
+
+<button type="button">
+<span>Creative AI &amp; Visual Content Package</span>
+<span>＋</span>
+</button>
+
+<div class="service-content">
+
+<div>
+
+<p>
+This service combines photo editing, promotional graphics, short-form video concepts, cinematic visual direction, and AI-assisted generation workflows. The objective is to help businesses produce more creative variations while maintaining consistent visual identity, messaging, and brand quality.
+</p>
+
+</div>
+
+</div>
+
+</article>
+
+
+<article class="service glass">
+
+<button type="button">
+<span>Business Website &amp; Software Engineering</span>
+<span>＋</span>
+</button>
+
+<div class="service-content">
+
+<div>
+
+<p>
+From a focused landing page to a larger business application, the development process considers information architecture, responsive UX, clean implementation, performance, security, integrations, database requirements, and future maintainability. The result is designed as a business asset rather than simply an online brochure.
+</p>
+
+</div>
+
+</div>
+
+</article>
+
+
+<article class="service glass">
+
+<button type="button">
+<span>Website Maintenance &amp; Technical Care</span>
+<span>＋</span>
+</button>
+
+<div class="service-content">
+
+<div>
+
+<p>
+Ongoing technical support can cover content changes, product updates, troubleshooting, performance checks, security hygiene, SSL awareness, domain and hosting coordination, and general improvements. This keeps owners focused on operating their businesses instead of constantly solving website problems.
+</p>
+
+</div>
+
+</div>
+
+</article>
+
+
+<article class="service glass">
+
+<button type="button">
+<span>Agile Project &amp; Delivery Management</span>
+<span>＋</span>
+</button>
+
+<div class="service-content">
+
+<div>
+
+<p>
+I use practical Scrum and Kanban principles to break complex projects into manageable deliverables. My learning path also includes LeanPM® Yellow Belt methodology, supporting a disciplined approach to scope, prioritization, continuous improvement, risk awareness, and transparent delivery.
+</p>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section id="experience">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">04 / Education &amp; Credentials</span>
+
+<h2>
+A learning journey designed for the future of digital business.
+</h2>
+
+<p>
+My education combines formal software engineering with practical learning in computer science, marketing, agile delivery, project management, data science, artificial intelligence, and generative creative technology.
+</p>
+
+</div>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<i class="timeline-dot"></i>
+
+<article class="timeline-card glass">
+
+<small>EXPECTED 2028</small>
+
+<h3>
+BSc (Hons) in Software Engineering
+</h3>
+
+<p>
+Java Institute for Advanced Technology, Sri Lanka. The degree pathway strengthens my foundation in software engineering, application development, problem solving, architecture, and professional technology practices.
+</p>
+
+<div class="chips">
+<span class="chip">Software Engineering</span>
+<span class="chip">Architecture</span>
+<span class="chip">Development</span>
+</div>
+
+</article>
+
+</div>
+
+
+<div class="timeline-item">
+
+<i class="timeline-dot"></i>
+
+<article class="timeline-card glass">
+
+<small>SAYLOR ACADEMY</small>
+
+<h3>
+Computer Science Academic Track
+</h3>
+
+<p>
+CS302 Software Engineering — 90.32%; CS101 Introduction to Programming — 88.00%; CS102 Computer Science II — 84.62%. These results reflect structured independent learning alongside formal education.
+</p>
+
+<div class="chips">
+<span class="chip">CS302 · 90.32%</span>
+<span class="chip">CS101 · 88.00%</span>
+<span class="chip">CS102 · 84.62%</span>
+</div>
+
+</article>
+
+</div>
+
+
+<div class="timeline-item">
+
+<i class="timeline-dot"></i>
+
+<article class="timeline-card glass">
+
+<small>MARKETING &amp; MANAGEMENT</small>
+
+<h3>
+Professional Business &amp; Agile Learning
+</h3>
+
+<p>
+Social Media Marketing Professional and Agile Project Management through HP LIFE, together with Lean Project Management Yellow Belt learning through LeanPM.org. These credentials strengthen the bridge between technical execution and business delivery.
+</p>
+
+<div class="chips">
+<span class="chip">HP LIFE</span>
+<span class="chip">Agile</span>
+<span class="chip">LeanPM® Yellow Belt</span>
+</div>
+
+</article>
+
+</div>
+
+
+<div class="timeline-item">
+
+<i class="timeline-dot"></i>
+
+<article class="timeline-card glass">
+
+<small>AI &amp; EMERGING TECHNOLOGY</small>
+
+<h3>
+Data, AI &amp; Generative Creative Workflows
+</h3>
+
+<p>
+Learning in Data Science &amp; AI for Business Professionals, advanced AI prompt engineering, and generative-AI tools for digital creators. The goal is to use emerging technology as a practical productivity and creative multiplier.
+</p>
+
+<div class="chips">
+<span class="chip">AI</span>
+<span class="chip">Prompt Engineering</span>
+<span class="chip">Generative AI</span>
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CALCULATOR -->
+<section id="calculator">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">05 / Solution Calculator</span>
+
+<h2>
+Build a package that fits your next digital move.
+</h2>
+
+<p>
+Select the services that match your current needs and receive an instant planning estimate. This calculator is illustrative; final pricing depends on scope, complexity, content volume, integrations, timelines, and ongoing requirements.
+</p>
+
+</div>
+
+
+<div class="calc-grid">
+
+
+<div class="calc-panel glass">
+
+<h3>Choose your requirements</h3>
+
+<div class="checks">
+
+<label class="check">
+
+<input type="checkbox" data-price="250" data-name="Social Media Management">
+
+<span>
+Social Media Management
+<small>— from $250</small>
+</span>
+
+</label>
+
+
+<label class="check">
+
+<input type="checkbox" data-price="180" data-name="AI Content Package">
+
+<span>
+AI Content Package
+<small>— from $180</small>
+</span>
+
+</label>
+
+
+<label class="check">
+
+<input type="checkbox" data-price="650" data-name="Website / Software Setup">
+
+<span>
+Software Engineering Setup
+<small>— from $650</small>
+</span>
+
+</label>
+
+
+<label class="check">
+
+<input type="checkbox" data-price="120" data-name="Monthly Website Maintenance">
+
+<span>
+Monthly Website Maintenance
+<small>— from $120</small>
+</span>
+
+</label>
+
+
+<label class="check">
+
+<input type="checkbox" data-price="220" data-name="Creative Media Package">
+
+<span>
+Creative Media Package
+<small>— from $220</small>
+</span>
+
+</label>
+
+</div>
+
+</div>
+
+
+<div class="quote-panel glass">
+
+<span class="quote-label">
+Estimated starting budget
+</span>
+
+<div class="quote" id="quote">
+$0
+</div>
+
+<p class="quote-details" id="quoteDetails">
+Select one or more services to create your package.
+</p>
+
+<a href="#contact" class="btn primary">
+Discuss This Package →
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">06 / Selected Work</span>
+
+<h2>
+Case-study thinking, not just a gallery.
+</h2>
+
+<p>
+The portfolio is organized around the type of problem solved. Each concept demonstrates how strategy, creative execution, technical thinking, and measurable outcomes can work together. Open a project to see its strategic and technical breakdown.
+</p>
+
+</div>
+
+
+<div class="filters">
+
+<button class="filter active" data-filter="all">
+All
+</button>
+
+<button class="filter" data-filter="social">
+Social Media
+</button>
+
+<button class="filter" data-filter="creative">
+Creative AI / Photo
+</button>
+
+<button class="filter" data-filter="web">
+Web Engineering
+</button>
+
+<button class="filter" data-filter="maintenance">
+Website Maintenance
+</button>
+
+</div>
+
+
+<div class="projects">
+
+
+<article
+class="project glass highlight"
+data-cat="social"
+data-title="Local Brand Growth System"
+data-description="A strategic social-media framework for a local business: audience research, content pillars, campaign planning, profile optimization, short-form creative direction, and analytics checkpoints. The objective is to turn inconsistent posting into a repeatable acquisition and awareness system."
+data-meta="Focus: Content Strategy · Platform Growth · Lead Generation"
+>
+
+<div class="project visual"></div>
+
+<div class="project-body">
+
+<small>SOCIAL MEDIA</small>
+
+<h3>
+Local Brand Growth System
+</h3>
+
+<p>
+Strategy-led social content architecture built for consistent visibility and qualified attention.
+</p>
+
+</div>
+
+</article>
+
+
+<article
+class="project glass"
+data-cat="creative"
+data-title="Cinematic AI Creative Lab"
+data-description="A visual production workflow combining image editing, cinematic art direction, prompt engineering, retouching, and social-ready compositions. The workflow is designed to accelerate ideation while keeping the final creative direction intentional and brand-aware."
+data-meta="Focus: AI Prompting · Photo Editing · Creative Direction"
+>
+
+<div class="project visual"></div>
+
+<div class="project-body">
+
+<small>CREATIVE AI</small>
+
+<h3>
+Cinematic AI Creative Lab
+</h3>
+
+<p>
+AI-assisted visual experimentation transformed into polished promotional assets.
+</p>
+
+</div>
+
+</article>
+
+
+<article
+class="project glass"
+data-cat="web"
+data-title="Business Web Experience"
+data-description="A responsive business website concept focused on clear information hierarchy, mobile usability, conversion pathways, fast loading, accessible interactions, and maintainable code. The experience connects brand storytelling with practical business functionality."
+data-meta="Focus: UX · Responsive Development · Performance"
+>
+
+<div class="project visual"></div>
+
+<div class="project-body">
+
+<small>WEB ENGINEERING</small>
+
+<h3>
+Business Web Experience
+</h3>
+
+<p>
+A conversion-focused interface engineered around speed, clarity, trust and usability.
+</p>
+
+</div>
+
+</article>
+
+
+<article
+class="project glass"
+data-cat="web"
+data-title="Business Dashboard Architecture"
+data-description="A dashboard concept for presenting operational information in a focused interface. The architecture emphasizes component reuse, data readability, responsive behavior, permission-aware thinking, and an extensible foundation for future integrations."
+data-meta="Focus: Dashboard UX · Data Interfaces · Architecture"
+>
+
+<div class="project visual"></div>
+
+<div class="project-body">
+
+<small>SOFTWARE</small>
+
+<h3>
+Business Dashboard Architecture
+</h3>
+
+<p>
+Structured data interfaces designed to make business information easier to understand.
+</p>
+
+</div>
+
+</article>
+
+
+<article
+class="project glass"
+data-cat="maintenance"
+data-title="Website Care System"
+data-description="A recurring website-care workflow covering updates, content changes, performance checks, security hygiene, domain and SSL awareness, troubleshooting, and operational support. The goal is a healthier website that remains useful long after launch."
+data-meta="Focus: Maintenance · Performance · Security Hygiene"
+>
+
+<div class="project visual"></div>
+
+<div class="project-body">
+
+<small>MAINTENANCE</small>
+
+<h3>
+Website Care System
+</h3>
+
+<p>
+Ongoing technical care designed to protect reliability and keep business websites current.
+</p>
+
+</div>
+
+</article>
+
+
+<article
+class="project glass"
+data-cat="social"
+data-title="Multi-Platform Campaign Engine"
+data-description="A cross-platform campaign model adapting one strategic idea into platform-specific formats for Facebook, Instagram, TikTok, LinkedIn, YouTube and X. The system balances consistency with native platform behavior, allowing a campaign to become a connected content ecosystem."
+data-meta="Focus: Campaigns · Cross-Platform · Content Repurposing"
+>
+
+<div class="project visual"></div>
+
+<div class="project-body">
+
+<small>SOCIAL MEDIA</small>
+
+<h3>
+Multi-Platform Campaign Engine
+</h3>
+
+<p>
+One campaign idea expanded into a coherent multi-channel communication system.
+</p>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PHILOSOPHY -->
+<section>
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">07 / Working Philosophy</span>
+
+<h2>
+Good digital work should create momentum.
+</h2>
+
+<p>
+I believe the strongest digital projects are built through clarity, experimentation, iteration, and measurable learning.
+</p>
+
+</div>
+
+
+<div class="philosophy glass">
+
+<p>
+A good strategy should be understandable. A good design should reduce friction. Good code should be maintainable. Good marketing should have a reason behind every important action. And good collaboration should make the client feel informed rather than overwhelmed.
+</p>
+
+<br>
+
+<p>
+My preferred workflow begins with discovery: understanding the business, its audience, current digital presence, competitors, challenges, resources, and desired outcome. The next step is defining a focused direction and prioritizing the highest-value actions.
+</p>
+
+<br>
+
+<p>
+During execution, I favor modular systems, reusable components, clear communication, and iterative testing. After delivery, I look at what can be improved through analytics, feedback, technical monitoring, or new creative opportunities. This creates a cycle where digital work becomes an ongoing growth engine rather than a one-time launch.
+</p>
+
+<br>
+
+<p>
+I also value continuous learning. Technology changes rapidly, especially across artificial intelligence, web platforms, content algorithms, creative tooling, and software engineering practices. Rather than chasing every trend, I focus on understanding which developments can genuinely improve productivity, quality, customer experience, or business outcomes.
+</p>
+
+<br>
+
+<p>
+That mindset helps me combine established fundamentals with emerging tools responsibly. The goal is simple: create digital experiences that look exceptional, work reliably, communicate clearly, and contribute to real business progress.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="eyebrow">08 / Let's Connect</span>
+
+<h2>
+Have a business problem worth solving?
+</h2>
+
+<p>
+Tell me what you are building, improving, launching, or trying to grow. Whether the requirement is social media management, creative production, a business website, software engineering, AI-assisted content, or ongoing technical support, the first conversation can focus on understanding the opportunity and identifying the most practical next step.
+</p>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-card glass">
+
+<h3>
+Direct contact
+</h3>
+
+
+<div class="contact-links">
+
+
+<button
+class="contact-link"
+data-copy="+94 72 043 6193"
+>
+
+<span>
+
+<b>Phone</b>
+<br>
+
+<span>
++94 72 043 6193
+</span>
+
+</span>
+
+<b>
+Copy
+</b>
+
+</button>
+
+
+<button
+class="contact-link"
+data-copy="idurangadakshitha9@gmail.com"
+>
+
+<span>
+
+<b>Email</b>
+<br>
+
+<span>
+idurangadakshitha9@gmail.com
+</span>
+
+</span>
+
+<b>
+Copy
+</b>
+
+</button>
+
+
+</div>
+
+
+<div class="map-badge">
+
+📍 <strong>Pannala, Sri Lanka</strong>
+
+<br>
+
+<span>
+Available for remote collaborations and digital projects.
+</span>
+
+</div>
+
+
+<div class="socials">
+
+<a
+class="social"
+href="https://www.linkedin.com/"
+target="_blank"
+rel="noopener"
+aria-label="LinkedIn"
+>
+in
+</a>
+
+<a
+class="social"
+href="https://www.facebook.com/"
+target="_blank"
+rel="noopener"
+aria-label="Facebook"
+>
+f
+</a>
+
+<a
+class="social"
+href="https://www.instagram.com/"
+target="_blank"
+rel="noopener"
+aria-label="Instagram"
+>
+◎
+</a>
+
+<a
+class="social"
+href="https://www.youtube.com/"
+target="_blank"
+rel="noopener"
+aria-label="YouTube"
+>
+▶
+</a>
+
+</div>
+
+</div>
+
+
+<div class="contact-card glass">
+
+<form class="form" id="contactForm">
+
+<div class="field">
+
+<label for="name">
+YOUR NAME
+</label>
+
+<input
+id="name"
+required
+placeholder="Your name"
+>
+
+</div>
+
+
+<div class="field">
+
+<label for="email">
+EMAIL ADDRESS
+</label>
+
+<input
+id="email"
+type="email"
+required
+placeholder="you@example.com"
+>
+
+</div>
+
+
+<div class="field">
+
+<label for="message">
+PROJECT DETAILS
+</label>
+
+<textarea
+id="message"
+rows="7"
+required
+placeholder="Tell me about your business, project, goals and what you need help with..."
+></textarea>
+
+</div>
+
+
+<button
+class="btn primary"
+type="submit"
+>
+Prepare Email Inquiry →
+</button>
+
+
+<p
+id="formStatus"
+style="font-size:.78rem;color:var(--muted)"
+></p>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+<div class="container">
+
+<span>
+© <span id="year"></span>
+Dakshitha Iduranga Gunawardana. All rights reserved.
+</span>
+
+<span>
+Social Media · Growth · Creative AI · Software Engineering
+</span>
+
+</div>
+
+</footer>
+
+
+<button
+class="top-btn"
+id="topBtn"
+aria-label="Back to top"
+>
+↑
+</button>
+
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+
+<div class="modal-box glass">
+
+<button
+class="close"
+id="closeModal"
+aria-label="Close"
+>
+×
+</button>
+
+<span class="eyebrow">
+Case Study
+</span>
+
+<h3 id="modalTitle">
+Project
+</h3>
+
+<p id="modalDescription"></p>
+
+<div
+class="modal-meta"
+id="modalMeta"
+></div>
+
+</div>
+
+</div>
+
+
+<script>
+
+(function(){
+
+"use strict";
+
+
+/* ==============================
+   BASIC SELECTORS
+============================== */
+
+const $ = (selector, root=document) =>
+  root.querySelector(selector);
+
+const $$ = (selector, root=document) =>
+  [...root.querySelectorAll(selector)];
+
+
+/* ==============================
+   MOBILE NAVIGATION
+============================== */
+
+try{
+
+const menu = $("#menu");
+const nav = $("#navLinks");
+
+menu?.addEventListener("click", function(){
+
+  nav?.classList.toggle("open");
+
+});
+
+
+$$(".nav-links a").forEach(function(link){
+
+  link.addEventListener("click", function(){
+
+    nav?.classList.remove("open");
+
+  });
+
+});
+
+
+/* ==============================
+   TYPING ANIMATION
+============================== */
+
+const typing = $("#typing");
+
+const roles = [
+  "Social Media Manager",
+  "Digital Growth Strategist",
+  "Software Engineer & Web Developer",
+  "Creative AI Workflow Builder"
+];
+
+let roleIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typingLoop(){
+
+  if(!typing) return;
+
+  const current = roles[roleIndex];
+
+  if(!deleting){
+
+    typing.textContent =
+      current.slice(0,charIndex++);
+
+  }else{
+
+    typing.textContent =
+      current.slice(0,charIndex--);
+
+  }
+
+  let delay = deleting ? 45 : 75;
+
+  if(!deleting && charIndex > current.length){
+
+    deleting = true;
+    delay = 1300;
+
+  }
+
+  if(deleting && charIndex < 0){
+
+    deleting = false;
+    roleIndex = (roleIndex + 1) % roles.length;
+    charIndex = 0;
+    delay = 400;
+
+  }
+
+  setTimeout(typingLoop,delay);
+
+}
+
+typingLoop();
+
+
+/* ==============================
+   SCROLL PROGRESS
+============================== */
+
+const progress = $("#progress");
+const roadFill = $("#roadFill");
+const vehicle = $("#vehicle");
+const topBtn = $("#topBtn");
+
+function updateScroll(){
+
+  const documentElement = document.documentElement;
+
+  const maxScroll =
+    documentElement.scrollHeight - window.innerHeight;
+
+  const percentage =
+    maxScroll > 0
+    ? (window.scrollY / maxScroll) * 100
+    : 0;
+
+  if(progress){
+
+    progress.style.width =
+      percentage + "%";
+
+  }
+
+  if(roadFill){
+
+    roadFill.style.height =
+      percentage + "%";
+
+  }
+
+  if(vehicle){
+
+    vehicle.style.top =
+      percentage + "%";
+
+  }
+
+  if(topBtn){
+
+    topBtn.classList.toggle(
+      "show",
+      window.scrollY > 600
+    );
+
+  }
+
+}
+
+window.addEventListener(
+  "scroll",
+  updateScroll,
+  {passive:true}
+);
+
+updateScroll();
+
+
+/* ==============================
+   BACK TO TOP
+============================== */
+
+topBtn?.addEventListener(
+  "click",
+  function(){
+
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
+    });
+
+  }
+);
+
+
+/* ==============================
+   COUNTER ANIMATION
+============================== */
+
+const counters = $$(".counter");
+
+const counterObserver =
+new IntersectionObserver(function(entries){
+
+  entries.forEach(function(entry){
+
+    if(!entry.isIntersecting) return;
+
+    const element = entry.target;
+
+    const target =
+      parseFloat(element.dataset.target || 0);
+
+    const duration = 1400;
+
+    let startTime = null;
+
+    function animateCounter(time){
+
+      if(!startTime){
+
+        startTime = time;
+
+      }
+
+      const progressValue =
+        Math.min(
+          (time - startTime) / duration,
+          1
+        );
+
+      const eased =
+        1 - Math.pow(1 - progressValue,3);
+
+      const value =
+        target * eased;
+
+      if(target === 99.8){
+
+        element.textContent =
+          value.toFixed(1) + "%";
+
+      }else if(target === 100){
+
+        element.textContent =
+          "+" + Math.round(value) + "K";
+
+      }else{
+
+        element.textContent =
+          "+" + Math.round(value);
+
+      }
+
+      if(progressValue < 1){
+
+        requestAnimationFrame(
+          animateCounter
+        );
+
+      }
+
+    }
+
+    requestAnimationFrame(
+      animateCounter
+    );
+
+    counterObserver.unobserve(element);
+
+  });
+
+},{
+  threshold:.4
+});
+
+
+counters.forEach(function(counter){
+
+  counterObserver.observe(counter);
+
+});
+
+
+/* ==============================
+   SKILL PROGRESS
+============================== */
+
+const progressObserver =
+new IntersectionObserver(function(entries){
+
+  entries.forEach(function(entry){
+
+    if(!entry.isIntersecting) return;
+
+    $$(".progress i",entry.target)
+    .forEach(function(bar){
+
+      setTimeout(function(){
+
+        bar.style.width =
+          bar.dataset.width || "0%";
+
+      },150);
+
+    });
+
+    progressObserver.unobserve(entry.target);
+
+  });
+
+},{
+  threshold:.25
+});
+
+
+$$(".skill-card").forEach(function(card){
+
+  progressObserver.observe(card);
+
+});
+
+
+/* ==============================
+   ACCORDIONS
+============================== */
+
+$$(".service button").forEach(function(button){
+
+  button.addEventListener(
+    "click",
+    function(){
+
+      const service =
+        button.closest(".service");
+
+      service?.classList.toggle("open");
+
+    }
+  );
+
+});
+
+
+/* ==============================
+   SERVICE CALCULATOR
+============================== */
+
+const quote = $("#quote");
+const quoteDetails = $("#quoteDetails");
+
+const checks =
+$$(".check input");
+
+
+function calculateQuote(){
+
+  let total = 0;
+  const selected = [];
+
+  checks.forEach(function(check){
+
+    if(check.checked){
+
+      total +=
+        Number(check.dataset.price || 0);
+
+      selected.push(
+        check.dataset.name
+      );
+
+    }
+
+  });
+
+  if(quote){
+
+    quote.textContent =
+      "$" + total.toLocaleString();
+
+    quote.style.animation = "none";
+
+    void quote.offsetWidth;
+
+    quote.style.animation =
+      "counter-number-tick .35s ease";
+
+  }
+
+  if(quoteDetails){
+
+    quoteDetails.textContent =
+      selected.length
+      ? selected.join(" · ")
+      : "Select one or more services to create your package.";
+
+  }
+
+}
+
+
+checks.forEach(function(check){
+
+  check.addEventListener(
+    "change",
+    calculateQuote
+  );
+
+});
+
+
+/* ==============================
+   PORTFOLIO FILTER
+============================== */
+
+const filters =
+$$(".filter");
+
+const projects =
+$$(".project");
+
+
+filters.forEach(function(filter){
+
+  filter.addEventListener(
+    "click",
+    function(){
+
+      filters.forEach(function(item){
+
+        item.classList.remove("active");
+
+      });
+
+      filter.classList.add("active");
+
+      const category =
+        filter.dataset.filter;
+
+      projects.forEach(function(project){
+
+        const shouldShow =
+          category === "all" ||
+          project.dataset.cat === category;
+
+        project.classList.toggle(
+          "hidden",
+          !shouldShow
+        );
+
+        if(shouldShow){
+
+          project.style.animation =
+            "none";
+
+          void project.offsetWidth;
+
+          project.style.animation =
+            "tab-slide-switch .4s ease both";
+
+        }
+
+      });
+
+    }
+  );
+
+});
+
+
+/* ==============================
+   PROJECT MODAL
+============================== */
+
+const modal = $("#modal");
+const closeModal = $("#closeModal");
+
+projects.forEach(function(project){
+
+  project.addEventListener(
+    "click",
+    function(){
+
+      $("#modalTitle").textContent =
+        project.dataset.title || "Project";
+
+      $("#modalDescription").textContent =
+        project.dataset.description || "";
+
+      $("#modalMeta").textContent =
+        project.dataset.meta || "";
+
+      modal?.classList.add("open");
+
+    }
+  );
+
+});
+
+
+function hideModal(){
+
+  modal?.classList.remove("open");
+
+}
+
+
+closeModal?.addEventListener(
+  "click",
+  hideModal
+);
+
+
+modal?.addEventListener(
+  "click",
+  function(event){
+
+    if(event.target === modal){
+
+      hideModal();
+
+    }
+
+  }
+);
+
+
+document.addEventListener(
+  "keydown",
+  function(event){
+
+    if(event.key === "Escape"){
+
+      hideModal();
+
+    }
+
+  }
+);
+
+
+/* ==============================
+   COPY PHONE / EMAIL
+============================== */
+
+$$(".contact-link").forEach(function(button){
+
+  button.addEventListener(
+    "click",
+    async function(){
+
+      const value =
+        button.dataset.copy;
+
+      try{
+
+        await navigator.clipboard.writeText(value);
+
+        const action =
+          button.lastElementChild;
+
+        const oldText =
+          action.textContent;
+
+        action.textContent =
+          "Copied!";
+
+        setTimeout(function(){
+
+          action.textContent =
+            oldText;
+
+        },1300);
+
+      }catch(error){
+
+        window.prompt(
+          "Copy this value:",
+          value
+        );
+
+      }
+
+    }
+  );
+
+});
+
+
+/* ==============================
+   CONTACT FORM
+============================== */
+
+$("#contactForm")?.addEventListener(
+  "submit",
+  function(event){
+
+    event.preventDefault();
+
+    const name =
+      $("#name")?.value.trim();
+
+    const email =
+      $("#email")?.value.trim();
+
+    const message =
+      $("#message")?.value.trim();
+
+    if(!name || !email || !message){
+
+      return;
+
+    }
+
+    const subject =
+      encodeURIComponent(
+        "Portfolio Project Inquiry — " +
+        name
+      );
+
+    const body =
+      encodeURIComponent(
+        "Hello Dakshitha,\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n\n" +
+        "Project details:\n" +
+        message +
+        "\n\nSent from the Dakshitha Iduranga Gunawardana portfolio."
+      );
+
+    const status =
+      $("#formStatus");
+
+    if(status){
+
+      status.textContent =
+        "Opening your email application…";
+
+    }
+
+    window.location.href =
+      "mailto:idurangadakshitha9@gmail.com" +
+      "?subject=" + subject +
+      "&body=" + body;
+
+  }
+);
+
+
+/* ==============================
+   BUTTON RIPPLE
+============================== */
+
+$$(".btn").forEach(function(button){
+
+  button.addEventListener(
+    "click",
+    function(event){
+
+      const rect =
+        button.getBoundingClientRect();
+
+      const ripple =
+        document.createElement("span");
+
+      ripple.style.cssText =
+        "position:absolute;" +
+        "width:18px;" +
+        "height:18px;" +
+        "border-radius:50%;" +
+        "background:rgba(255,255,255,.25);" +
+        "left:" +
+        (event.clientX - rect.left - 9) +
+        "px;" +
+        "top:" +
+        (event.clientY - rect.top - 9) +
+        "px;" +
+        "pointer-events:none;" +
+        "animation:ripple .65s ease-out forwards;";
+
+      button.appendChild(ripple);
+
+      setTimeout(function(){
+
+        ripple.remove();
+
+      },700);
+
+    }
+  );
+
+});
+
+
+/* ==============================
+   MAGNETIC BUTTON
+============================== */
+
+$$(".magnetic").forEach(function(button){
+
+  button.addEventListener(
+    "mousemove",
+    function(event){
+
+      const rect =
+        button.getBoundingClientRect();
+
+      const x =
+        (event.clientX -
+        rect.left -
+        rect.width / 2) * .12;
+
+      const y =
+        (event.clientY -
+        rect.top -
+        rect.height / 2) * .12;
+
+      button.style.transform =
+        "translate(" + x + "px," + y + "px)";
+
+    }
+  );
+
+  button.addEventListener(
+    "mouseleave",
+    function(){
+
+      button.style.transform = "";
+
+    }
+  );
+
+});
+
+
+/* ==============================
+   AMBIENT PARTICLES
+============================== */
+
+const particleCount =
+  window.matchMedia("(max-width:720px)").matches
+  ? 8
+  : 16;
+
+for(
+  let i = 0;
+  i < particleCount;
+  i++
+){
+
+  const particle =
+    document.createElement("span");
+
+  particle.className =
+    "particle";
+
+  particle.style.left =
+    Math.random() * 100 + "vw";
+
+  particle.style.top =
+    50 + Math.random() * 50 + "vh";
+
+  particle.style.animationDuration =
+    6 + Math.random() * 9 + "s";
+
+  particle.style.animationDelay =
+    Math.random() * 8 + "s";
+
+  document.body.appendChild(
+    particle
+  );
+
+}
+
+
+/* ==============================
+   CURRENT YEAR
+============================== */
+
+const year = $("#year");
+
+if(year){
+
+  year.textContent =
+    new Date().getFullYear();
+
+}
+
+
+}catch(error){
+
+  console.error(
+    "Portfolio initialization error:",
+    error
+  );
+
+}
+
+})();
+
+</script>
+
+</body>
+</html>
